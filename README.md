@@ -67,9 +67,7 @@ Sentiment Analysis using Python and NLP.
 ## 🔥 GitHub Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com?user=Kamaljetwani100&theme=github-dark&hide_border=true"/>
-
+  <img src="https://streak-stats.demolab.com?user=Kamaljetwani100&theme=github-dark&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
