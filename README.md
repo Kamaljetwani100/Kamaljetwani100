@@ -92,8 +92,8 @@ Sentiment Analysis using Python and NLP.
 
 ## 📫 Connect With Me
 
-- 💼 LinkedIn: https://www.linkedin.com/in/kamal-jetwani
-- 📧 Email: kamaljetwani80@gmail.com
+- 💼 LinkedIn: https://www.linkedin.com/in/kamal-jetwani-310bb7397/
+- 📧 Email: kamaljetwani100@gmail.com
 
 ---
 
