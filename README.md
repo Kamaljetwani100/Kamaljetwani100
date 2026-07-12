@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Kamal Jetwani</h1>
 
-<h3 align="center">B.Tech CSE (Data Science) Student | Web Developer | Data Science Enthusiast</h3>
+<h3 align="center">
+B.Tech CSE (Data Science) Student | Web Developer | Data Science Enthusiast
+</h3>
 
 ---
 
@@ -40,7 +42,7 @@ Credit Card Fraud Detection Dashboard using Machine Learning and Streamlit.
 Mentor Booking Platform using HTML, CSS and JavaScript.
 
 ### 🔹 Student Portal
-Student Portal using PHP, MySQL and XAMPP.
+Student Portal using PHP and MySQL.
 
 ### 🔹 Customer Churn Prediction
 Machine Learning model for predicting customer churn.
@@ -54,9 +56,9 @@ Sentiment Analysis using Python and NLP.
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Kamaljetwani100&show_icons=true&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=Kamaljetwani100&show_icons=true&theme=github_dark&hide_border=true"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kamaljetwani100&layout=compact&theme=github_dark&hide_border=true"/>
+<img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Kamaljetwani100&layout=compact&theme=github_dark&hide_border=true"/>
 
 </p>
 
@@ -83,7 +85,7 @@ Sentiment Analysis using Python and NLP.
 
 ## 🎯 Goals
 
-- Build impactful web applications
+- Build impactful Web Applications
 - Master Data Science & Machine Learning
 - Contribute to Open Source
 - Secure a Software / Data Science Internship
